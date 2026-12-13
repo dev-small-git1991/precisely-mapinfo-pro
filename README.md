@@ -123,3 +123,4 @@ Font substitution in the PDF writer often causes shifted labels. Embed fonts or 
 Precisely Mapinfo Pro is a commercial product of Precisely. MapInfo, MapBasic, and TAB are associated trademarks. Refer to Precisely documentation and licensing terms for current capabilities, supported file formats, and update details.
 
 <!-- m:717f3c1363 -->
+
